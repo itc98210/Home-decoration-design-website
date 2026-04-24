@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumière Design - 房屋裝潢設計</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .lake-green-gradient {
+            background: linear-gradient(135deg, #E0F2F1 0%, #80CBC4 100%);
+        }
+    </style>
+</head>
+<body class="bg-white font-sans text-gray-800 antialiased selection:bg-[#4DB6AC] selection:text-white">
+    <!-- Navigation Bar -->
+    <nav class="w-full flex justify-between items-center px-8 md:px-12 py-6 max-w-7xl mx-auto">
+        <div class="text-2xl font-bold tracking-tight">Lumière Design</div>
+        <div class="hidden md:flex gap-8">
+            <a href="#" class="text-gray-800 hover:text-[#4DB6AC] transition font-medium">首頁</a>
+            <a href="#" class="text-gray-800 hover:text-[#4DB6AC] transition font-medium">作品集</a>
+            <a href="#" class="text-gray-800 hover:text-[#4DB6AC] transition font-medium">服務項目</a>
+        </div>
+        <button class="bg-[#4DB6AC] hover:bg-[#26A69A] text-white px-6 py-2.5 rounded font-bold transition shadow-sm hover:shadow-md">獲取報價</button>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="lake-green-gradient w-full flex flex-col items-center justify-center text-center px-6 py-32 gap-6 relative overflow-hidden">
+        <h1 class="text-5xl md:text-6xl font-bold text-gray-800 max-w-4xl leading-tight tracking-tight">
+            打造您的完美空間
+        </h1>
+        <p class="text-xl md:text-2xl text-gray-700 max-w-2xl font-light">
+            為提升您的日常居家生活量身打造的現代簡約室內設計。
+        </p>
+        <button class="bg-gray-800 hover:bg-gray-700 text-white px-8 py-4 rounded font-bold text-lg transition mt-4 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5">
+            查看我們的作品
+        </button>
+    </header>
+
+    <!-- Showcase Section -->
+    <section class="w-full max-w-7xl mx-auto px-6 md:px-12 py-24 flex flex-col items-center gap-16">
+        <h2 class="text-4xl font-bold text-gray-800 tracking-tight">精選專案</h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10 w-full">
+            <!-- Card 1 -->
+            <div class="flex flex-col gap-6 group cursor-pointer">
+                <div class="w-full h-72 bg-gray-100 rounded-xl overflow-hidden relative shadow-sm group-hover:shadow-xl transition-all duration-500">
+                    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&q=80&w=800" alt="Zen Living Space" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-700">
+                </div>
+                <div class="flex flex-col gap-2">
+                    <h3 class="text-2xl font-bold text-gray-800 group-hover:text-[#4DB6AC] transition-colors">禪意生活空間</h3>
+                    <p class="text-gray-500 leading-relaxed">注重自然採光與寧靜氛圍的平衡空間。</p>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="flex flex-col gap-6 group cursor-pointer">
+                <div class="w-full h-72 bg-gray-100 rounded-xl overflow-hidden relative shadow-sm group-hover:shadow-xl transition-all duration-500">
+                    <img src="https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&q=80&w=800" alt="Minimalist Bedroom" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-700">
+                </div>
+                <div class="flex flex-col gap-2">
+                    <h3 class="text-2xl font-bold text-gray-800 group-hover:text-[#4DB6AC] transition-colors">極簡臥室</h3>
+                    <p class="text-gray-500 leading-relaxed">俐落線條與細膩質感，打造完美的休憩空間。</p>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="flex flex-col gap-6 group cursor-pointer">
+                <div class="w-full h-72 bg-gray-100 rounded-xl overflow-hidden relative shadow-sm group-hover:shadow-xl transition-all duration-500">
+                    <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&q=80&w=800" alt="Modern Kitchen" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-700">
+                </div>
+                <div class="flex flex-col gap-2">
+                    <h3 class="text-2xl font-bold text-gray-800 group-hover:text-[#4DB6AC] transition-colors">現代廚房</h3>
+                    <p class="text-gray-500 leading-relaxed">為您的家庭核心打造俐落且兼具功能的設計。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="w-full bg-gray-900 py-12 flex flex-col justify-center items-center gap-4">
+        <div class="text-2xl font-bold text-white tracking-tight">Lumière Design</div>
+        <p class="text-sm text-gray-400">© 2026 Lumière Design. 保留所有權利。</p>
+    </footer>
+</body>
+</html>
